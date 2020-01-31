@@ -4,6 +4,6 @@ EDTracker DIY is an open source head tracking solution that provides gamers with
 
 The device can be constructed from freely available Arduino-style components
 
-There is a commercial product, [EDTracker Pro](https://www.edtracker.co.uk), which can be purchased separately for those who do not wish to build their own. Please note this GitHub project is in no way associated with EDTracker Pro and deals with the DIY version only. For any issues or support with EDTracker Pro please contact the manufacturers.
+There is a commercial product, [EDTracker Pro](https://www.edtracker.co.uk), which can be purchased separately for those who do not wish to build their own. Please note this GitHub project is in not associated with EDTracker Pro and deals with the DIY version only. **For any issues or support with EDTracker Pro please contact the manufacturers**.
 
 
