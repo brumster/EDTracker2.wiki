@@ -1,5 +1,5 @@
 You will need the following components
-* Sparkfun Pro Micro (or equivalent clone)
+* Sparkfun Pro Micro 16MHz (or equivalent clone)
 * MPU-9250 MEMS gyro
 * Tactile button
 
